@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DSA App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Modules</h2>
+
+        <button onclick="loadModule('sorting')">Sorting</button>
+        <button onclick="loadModule('stack')">Stack</button>
+        <button onclick="loadModule('linkedlist')">Linked List</button>
+        <button onclick="loadModule('search')">Searching</button>
+        <button onclick="loadModule('graph')">Graph</button>
+        <button onclick="loadModule('tree')">Tree</button>
+    </div>
+
+    <div class="main">
+        <div id="controls" class="controls"></div>
+        <div id="visualArea" class="visual-area"></div>
+        <div id="explanation"></div>
+        <div id="stats"></div>
+    </div>
+
+</div>
+
+<script src="modules/sorting.js"></script>
+<script src="modules/stack.js"></script>
+<script src="modules/linkedlist.js"></script>
+<script src="modules/search.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
